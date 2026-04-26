@@ -1,0 +1,41 @@
+*{
+    margin: 0px;
+    padding: 0px; 
+    box-sizing: content-box;
+}
+body{
+    background-image:url(image.jpg);
+    font-family:sans-serif;
+    background-size: cover;
+}
+header{
+background-color: rgba(0,0,0,0.5);
+text-align: center;
+color: azure;
+padding: 10px;
+}
+nav{
+background-color: rgba(0,0,0,0.6);
+display: flex;
+justify-content: center;
+gap: 20px;
+padding: 10px;
+}
+nav a{
+    color:white ;
+    text-decoration: none;
+    font-weight: bold;
+    transition-property: all;
+    transition-timing-function: linear;
+    transition-duration: 0.3s;
+    transition-delay: 5ms;
+    padding: 5px;
+    border-radius: 5px;
+
+}
+section{
+    padding: 10px;
+    border:1px ;
+    background-color: rgba(0,0,0);
+    border-radius: ;
+}
